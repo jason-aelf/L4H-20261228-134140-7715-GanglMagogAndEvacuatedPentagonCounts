@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Size three permits just left one and right two. Size two has no admissible left index.",
+      "clause": "range",
+      "conclusion": "These premises lead to the image equality for each individual admissible triple.",
+      "definitions": "With the right index at least size minus one, the computed width is positive.",
+      "dependencies": "Only order on naturals is used in converting the endpoints.",
+      "hypotheses": "The four non-strict and strict range tests come from adding two or three on both sides of the printed bounds.",
+      "nonvacuity": "Left one and right equal to size minus one work at every size at least three.",
+      "quantifiers": "The universal prefix binds all three natural indices, with no implicit fixed size.",
+      "scope_and_credit": "The domain is the one before the two extra tests on page 25, with the numbering of the revised edition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Size four, left two, right four is excluded by equality at the sum bound, even though it occurs in the preceding example.",
+      "clause": "strict",
+      "conclusion": "The equality is required exactly for the surviving triples. In width coordinates left is at most width and their sum is smaller than size.",
+      "definitions": "The left index is at most size minus two and strictly below the right, so the difference in the diagonal count cannot truncate.",
+      "dependencies": "Natural order cancellation suffices here. No assertion about the distribution of boundary statistics is needed.",
+      "hypotheses": "Adding two on the sum side and three on the difference side preserves both strict inequalities.",
+      "nonvacuity": "At size five, left two, right five gives sum seven below eight and difference three above two.",
+      "quantifiers": "The extra tests constrain the same universally bound indices, without an existential choice of width.",
+      "scope_and_credit": "The two strict restrictions belong to the comparison on page 25. The older fraction inequality on page 23 simplifies to the second one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At size three, left one, right two, only the last entry of the top Magog row survives. Its three possible values give count three.",
+      "clause": "magog",
+      "conclusion": "The two weak tests keep the intersection in Definition 2.6. Zero outside it makes equality of images precisely equality of restrictions.",
+      "definitions": "The Magog row is the row length minus the column plus one. Its diagonal index adds size minus column to that row.",
+      "dependencies": "Fill missing entries by the maximum of one and all retained lower bounds in the interlacing order. Along increasing paths the column never decreases. Between retained comparable endpoints the upward steps can precede the rightward ones, staying inside the cut.",
+      "hypotheses": "The upper bound by column follows down each column from its diagonal entry. Conversely the full bound implies the diagonal bound.",
+      "nonvacuity": "The constant array of ones on the triangle satisfies interlacing. Each valid triangle extends by zero because every entry is at most the size.",
+      "quantifiers": "All complete arrays on the finite square grid are filtered, with positive interlacing entries required only inside the triangle.",
+      "scope_and_credit": "Definitions 2.5 and 2.6 on pages four and five specify this side. Preimages are not counted with multiplicity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At size three, left one, right two this gives three images from seven arrays. Retaining a width of two on the other diagonal would give five.",
+      "clause": "equal",
+      "conclusion": "Column at most width and row length minus column below size minus left minus one retain the same shape after evacuation. The finite set image removes repeated outputs.",
+      "definitions": "Rightmost factor first in Definition 2.2 gives increasing row sweeps of decreasing length. Missing neighbors are omitted at both ends.",
+      "dependencies": "The row formula only reads valid neighbors. The involution identifies the evacuated set with Definition 5.1 and the intersection is the shape of Definition 6.1.",
+      "hypotheses": "Interlacing traps each entry between the two endpoints of the reflection, preserving positivity and making natural subtraction exact.",
+      "nonvacuity": "The full set contains the triangle of ones. The tip survives since size exceeds left plus one and the width is positive.",
+      "quantifiers": "The right image ranges over the same full input set. No extension of a cut is selected in advance.",
+      "scope_and_credit": "The source asks for equal counts of these restrictions, beyond the earlier comparison with Gog. A prescribed bijection and joint refinements are outside its scope.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4d405b9c54632b2c0c5b6c22f24d1ede4562a4ee4fc29e71c77992e703b07bb6",
+  "repository": "lean4human/L4H-20261228-134140-7715-GanglMagogAndEvacuatedPentagonCounts",
+  "reviewer_operation": "site-review-QNs99qLQQ8_MV7s3RJKy623S3SZeKL6ZP_P6o89RjQ4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The four clauses cover the full range and both strict tests, the first restriction, and the comparison with the evacuated second restriction. The grid is a harmless extension by unused entries and the image operation removes exactly the freedom in completing a restriction. No recurrence, example, choice of completion or extra statistic replaces the universal count.",
+  "source_digest": "e2ee867fde73270e1ae98485cf0c6b2d175c0b79fcaa42ed973281a35a780af5",
+  "target_id": "proposition"
+}
