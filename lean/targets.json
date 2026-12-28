@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "dcbfdd34c16e4f9dd21c5a2222530697de48e3b3bbe993b55d7eb0d22b352733",
-      "source": {
-        "revision": "ade7deec2f427e2a6835defb66a2ee659c2d181b",
-        "path": "README.md",
-        "sha256": "e2ee867fde73270e1ae98485cf0c6b2d175c0b79fcaa42ed973281a35a780af5",
-        "authors": [
-          "Moritz Gangl"
-        ],
-        "locator": "Section 6, page 25, Conjecture 6.8 on Magog and GOGAm pentagons",
-        "prior_credit": "Philippe Biane and Hayat Cheballah defined GOGAm pentagons and posed the same-shape comparison with Gog. Moritz Gangl proposed the comparison with his Magog pentagons. Gangl and Tomás Correia give proofs of the adjacent Gog and Magog count."
-      },
       "reading": {
         "en": {
           "statement": "For integers $n,l,r$ with $1\\le l\\le n-2<r\\le 2n-3$, $l+r<2n-2$ and $r-l>n-3$, put $k=r+2-n$ and $d=r-l$. Do the distinct Magog pentagons with parameters $(n,k,d)$ and the distinct GOGAm pentagons with parameters $(0,n,k,l+1)$ in Gangl’s notation always have equal counts?",
@@ -35,7 +23,43 @@
           "title": "Gangl 关于 Magog 和 GOGAm 五边形计数的猜想",
           "value": "此题考察先施行对合再换一种截法，能否保持不同截面的个数。结合已知的 Gog 与 Magog 等数结果，可判定 Biane 和 Cheballah 的同形猜想在这一族参数下是否成立。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At size three the only allowed triple has left index one and right index two. Magog keeps the last cell in its first row and GOGAm keeps the triangle tip. Using the removed side as the retained width would also keep a second cell. Example 6.7 has size four and indices two and four, so the strict sum bound excludes it.",
+        "correspondence": {
+          "conclusion": "Both sides are cardinalities of images of the same finite set of full arrays under different restriction maps. An array is counted only once on each side, independently of its completions.",
+          "correspondence": "In the Magog display the diagonal number is the size minus the column plus the row. The Gog display has row number equal to the size plus one minus the triangular row length. The deleted corner has row plus column at most the left parameter plus two, as in Gangl’s later proof of Corollary 1.3. Keeping the same shape after evacuation thus uses the common width on the left and the size minus the left parameter minus one diagonals on the right. Biane and Cheballah define evacuation by a product of row operations. Applying its rightmost factor first gives increasing sweeps of decreasing lengths. Every updated entry lies in its interlacing interval, so reflection uses exact natural subtraction. At the ends a missing neighbor is ignored. Every grid representing a given triangle has the same restrictions since no operation reads outside the valid cells. Conversely every triangle fits the grid and has a zero-padded extension.",
+          "definitions": "The entry in row u and column j of the left-aligned Magog array is the triangular entry with indices i equal to j plus u minus one, and j. The row inequalities give interlacing on one side and the column inequalities on the other. The first row bound propagates down each column. Conversely interlacing and the propagated bound give exactly those array conditions.",
+          "hypotheses": "Both strict inequalities are retained. The lower bounds imply that the size is at least three and the right index exceeds the left index. Moving constants across inequalities avoids truncated natural subtraction. The common width is the right index plus two minus the size.",
+          "reviewer": "site-review-QNs99qLQQ8_MV7s3RJKy623S3SZeKL6ZP_P6o89RjQ4",
+          "scope": "Only the Magog and GOGAm count in the second arXiv edition is asserted. The full same-shape conjecture, joint statistics and a prescribed bijection are outside this comparison.",
+          "source_statement": "Conjecture 6.8 compares two families of restrictions for every admissible triple. The paragraph directly above it specifies evacuation of whole Magog triangles and the same shape as the Gog pentagon of the preceding comparison."
+        },
+        "dependencies": "Mathlib finite function spaces and finite sets, list folds, natural order and arithmetic. The row operations follow Biane and Cheballah, Section 2.3. No enumeration theorem is assumed.",
+        "domains": "Natural indices and positive entries at most the size. A finite square grid supplies the valid triangle. On each output all discarded cells are set to zero.",
+        "evidence": {
+          "audit_sha256": "ca2a99e671dee74888eb3a4e2e2ba7397adb8224e0e43637143e71f16791ae32",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4d405b9c54632b2c0c5b6c22f24d1ede4562a4ee4fc29e71c77992e703b07bb6"
+        },
+        "nonvacuity": "For each size from three onward one may take left index one and right index one less than the size. The constant triangle of ones is a permitted input. The two restrictions both have a cell.",
+        "preparer": "site-publication-ade7deec2f427e2a6835defb66a2ee659c2d181b",
+        "reviewer": "site-review-QNs99qLQQ8_MV7s3RJKy623S3SZeKL6ZP_P6o89RjQ4",
+        "source_sha256": "e2ee867fde73270e1ae98485cf0c6b2d175c0b79fcaa42ed973281a35a780af5",
+        "target_digest": "dcbfdd34c16e4f9dd21c5a2222530697de48e3b3bbe993b55d7eb0d22b352733"
+      },
+      "source": {
+        "authors": [
+          "Moritz Gangl"
+        ],
+        "locator": "Section 6, page 25, Conjecture 6.8 on Magog and GOGAm pentagons",
+        "path": "README.md",
+        "prior_credit": "Philippe Biane and Hayat Cheballah defined GOGAm pentagons and posed the same-shape comparison with Gog. Moritz Gangl proposed the comparison with his Magog pentagons. Gangl and Tomás Correia give proofs of the adjacent Gog and Magog count.",
+        "revision": "ade7deec2f427e2a6835defb66a2ee659c2d181b",
+        "sha256": "e2ee867fde73270e1ae98485cf0c6b2d175c0b79fcaa42ed973281a35a780af5"
+      },
+      "state": "ready",
+      "target_digest": "dcbfdd34c16e4f9dd21c5a2222530697de48e3b3bbe993b55d7eb0d22b352733"
     }
   }
 }
