@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-134140-7715-GanglMagogAndEvacuatedPentagonCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dcbfdd34c16e4f9dd21c5a2222530697de48e3b3bbe993b55d7eb0d22b352733",
+      "source": {
+        "revision": "ade7deec2f427e2a6835defb66a2ee659c2d181b",
+        "path": "README.md",
+        "sha256": "e2ee867fde73270e1ae98485cf0c6b2d175c0b79fcaa42ed973281a35a780af5",
+        "authors": [
+          "Moritz Gangl"
+        ],
+        "locator": "Section 6, page 25, Conjecture 6.8 on Magog and GOGAm pentagons",
+        "prior_credit": "Philippe Biane and Hayat Cheballah defined GOGAm pentagons and posed the same-shape comparison with Gog. Moritz Gangl proposed the comparison with his Magog pentagons. Gangl and Tomás Correia give proofs of the adjacent Gog and Magog count."
+      },
+      "reading": {
+        "en": {
+          "statement": "For integers $n,l,r$ with $1\\le l\\le n-2<r\\le 2n-3$, $l+r<2n-2$ and $r-l>n-3$, put $k=r+2-n$ and $d=r-l$. Do the distinct Magog pentagons with parameters $(n,k,d)$ and the distinct GOGAm pentagons with parameters $(0,n,k,l+1)$ in Gangl’s notation always have equal counts?",
+          "title": "Gangl’s conjecture on the counts of Magog and GOGAm pentagons",
+          "value": "This would determine whether evacuation followed by a different cut preserves the number of distinct restrictions. Combined with the known Gog and Magog count it would resolve a family of the same-shape questions of Biane and Cheballah."
+        },
+        "zh": {
+          "statement": "设整数 $n,l,r$ 满足 $1\\le l\\le n-2<r\\le 2n-3$、$l+r<2n-2$ 和 $r-l>n-3$，令 $k=r+2-n$，$d=r-l$。按 Gangl 的记号，参数为 $(n,k,d)$ 的不同 Magog 五边形与参数为 $(0,n,k,l+1)$ 的不同 GOGAm 五边形是否总有相同的个数？",
+          "title": "Gangl 关于 Magog 和 GOGAm 五边形计数的猜想",
+          "value": "此题考察先施行对合再换一种截法，能否保持不同截面的个数。结合已知的 Gog 与 Magog 等数结果，可判定 Biane 和 Cheballah 的同形猜想在这一族参数下是否成立。"
+        }
+      }
+    }
+  }
 }
