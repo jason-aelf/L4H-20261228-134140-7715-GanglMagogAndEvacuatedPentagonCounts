@@ -31,3 +31,5 @@ elan run leanprover/lean4:v4.35.0 lean --trust=0 -DwarningAsError=true MagogExte
 ```
 
 原始结果见 [Gangl v2，Conjecture 6.8](https://arxiv.org/pdf/2309.15043v2#page=25)。三列的既有计算见[题仓讨论](https://github.com/lean4human/L4H-20261228-134140-7715-GanglMagogAndEvacuatedPentagonCounts/issues/2#issuecomment-8205235173)。原创说明按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供，代码遵循题仓软件许可。
+
+[原文表格与图 5 核验](source-audit.md)另附 Lean 复现。
